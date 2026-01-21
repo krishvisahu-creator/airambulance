@@ -103,10 +103,15 @@ Fixed-wing aircraft are the most commonly used option for long-distance and inte
 **Key Advantages:**
 
 •	Ideal for long-distance and interstate transfers
+
 •	Faster travel over large distances
+
 •	Equipped with advanced life-support systems
+
 •	Stable flight conditions for critically ill patients
+
 •	Space for medical team and accompanying attendants
+
 Fixed-wing air ambulances are especially suitable for transfers between distant cities and states where speed and medical stability are critical.
 
 **Helicopter Air Ambulance**
@@ -116,9 +121,13 @@ Helicopter air ambulances are used for short-distance transfers, emergency rescu
 **Key Advantages:**
 
 •	Quick takeoff and landing in confined spaces
+
 •	Access to remote or hard-to-reach locations
+
 •	Ideal for emergency pickups and trauma cases
+
 •	Rapid transfer to the nearest hospital or airport
+
 Helicopter services are often used to transport patients from remote areas to a nearby airport, where a fixed-wing air ambulance may continue the journey.
 
 **Commercial Aircraft with Medical Escort**
@@ -128,9 +137,13 @@ For patients who are stable but still require medical supervision, commercial fl
 **Key Advantages:**
 
 •	Cost-effective option for non-critical patients
+
 •	Suitable for long-distance transfers
+
 •	Continuous medical monitoring during the flight
+
 •	Comfortable travel for patients and attendants
+
 This option is carefully planned to ensure patient safety while minimizing costs.
 
 ## Who Can Benefit from These Services? ##
@@ -140,7 +153,9 @@ Air ambulance services are designed to support patients who require fast, safe, 
 **Critically Ill Patients**
 
 Patients suffering from life-threatening conditions such as organ failure, severe infections, or respiratory distress often need immediate transfer to specialized hospitals. Air ambulance services in Manipur provide continuous intensive care during transit, ensuring patient stability.
-Cardiac and Stroke Patients
+
+**Cardiac and Stroke Patients**
+
 Heart attacks and strokes require urgent medical attention within a limited time window. Rapid air transport helps patients reach advanced cardiac and neurological centers quickly, improving survival and recovery chances.
 
 **Accident and Trauma Victims**
