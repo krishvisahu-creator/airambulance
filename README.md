@@ -223,21 +223,27 @@ Families are provided with a clear estimate upfront, ensuring no hidden charges.
 ## Frequently Asked Questions (FAQs): ##
 
 1. How fast can an air ambulance reach Hyderabad from Manipur?
+   
 Typically, the transfer can be completed within a few hours, depending on weather and flight permissions.
 
-2. Is a doctor always present onboard?
+3. Is a doctor always present onboard?
+   
 Yes, depending on the patient’s condition, a qualified doctor and critical care nurse accompany the patient.
 
-3. Can family members travel with the patient?
+4. Can family members travel with the patient?
+   
 In most cases, one or two attendants can accompany the patient, subject to aircraft capacity and medical condition.
 
-4. What documents are required?
+5. What documents are required?
+   
 Medical reports, identification, and hospital admission confirmation are usually required. we assist with documentation.
 
-5. Are neonatal air ambulance services available?
+6. Are neonatal air ambulance services available?
+   
 Yes, we provide specialized neonatal and pediatric air ambulance services with incubators and trained staff.
 
-6. How do I book the service?
+7. How do I book the service?
+   
 You can contact us directly via phone or our official website for immediate assistance.
 
 ### Conclusion: ###
